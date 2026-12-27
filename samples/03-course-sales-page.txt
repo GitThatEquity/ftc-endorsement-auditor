@@ -1,0 +1,28 @@
+Sample 3: testimonials on a course sales page
+
+The company and people are fictional.
+
+Content:
+
+Web page for LaunchLoop, a freelancing course, English, adults new to freelancing.
+HEADLINE: From zero to booked out
+RATING BADGE: 4.9 out of 5 from our students
+TESTIMONIAL 1: "I made $12,000 in my first month." Priya S.
+PHOTO beside testimonial 1: a college student in a dorm room
+TESTIMONIAL 2: "The client email templates were clear and I liked the pace." Marcus T. (Marcus got the course free in exchange for an honest review.)
+REVIEW labeled "Most helpful review": "Worth every penny!" Five stars.
+EXPERT QUOTE: "The best start a freelancer can get." Dr. Lena Ortiz, business professor
+SEAL: Certified by the National Freelance Standards Board
+FOOTER, small grey text: Results not typical.
+
+Facts supplied:
+
+- Priya's full statement was: "I made $12,000 in my first month, after ten years of running an agency."
+- Priya and Marcus are real students who finished the course, and both statements were honest. Priya got nothing in return.
+- The photo is a stock image. Priya is 46.
+- LaunchLoop surveyed every student. Median first-month income was $140.
+- LaunchLoop has no evidence that the course caused Priya's income.
+- LaunchLoop does not publish reviews with fewer than four stars.
+- LaunchLoop staff picked the "most helpful" review. Visitors did not vote on it.
+- Dr. Ortiz is a chemistry professor, has not opened the course, and owns 2% of LaunchLoop.
+- LaunchLoop created and runs the National Freelance Standards Board, which has no other members and tests nothing.
